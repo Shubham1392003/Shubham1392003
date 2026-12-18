@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <radialGradient id="g" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#1f3b57"/>
+      <stop offset="1" stop-color="#05080d"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="300" fill="#0d1117"/>
+  <circle cx="200" cy="150" r="110" fill="url(#g)" stroke="#3FB950" stroke-opacity="0.4"/>
+  <g fill="none" stroke="#3FB950" stroke-opacity="0.25">
+    <ellipse cx="200" cy="150" rx="110" ry="40"/>
+    <ellipse cx="200" cy="150" rx="110" ry="80"/>
+    <ellipse cx="200" cy="150" rx="50" ry="110"/>
+    <line x1="90" y1="150" x2="310" y2="150"/>
+  </g>
+  <path d="M 290 110 Q 360 40 330 200" fill="none" stroke="#58a6ff" stroke-dasharray="4 4"/>
+  <circle cx="290" cy="110" r="4" fill="#3FB950">
+    <animate attributeName="r" values="4;8;4" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="5" fill="#f0883e">
+    <animateMotion dur="4s" repeatCount="indefinite" path="M 290 110 Q 360 40 330 200"/>
+  </circle>
+  <text x="200" y="285" text-anchor="middle" fill="#8b949e" font-family="monospace" font-size="12">./deploy --from pune --global</text>
+</svg>
