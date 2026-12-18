@@ -188,9 +188,6 @@ I’m studying artificial intelligence and machine learning in Pune and working 
 <a name="activity"></a>
 <h3><code>shubham@github ~ $ gh stats --year</code></h3>
 
-<!-- FIRST-RUN -->
-<p><a href="https://github.com/Shubham1392003?tab=overview">View my GitHub contributions</a></p>
-<!-- ARTWORK
 <table>
 <tr>
 <td align="center" valign="top"><img src="./github-stats.svg" width="425" alt="Public GitHub repositories, stars and followers" /></td>
@@ -217,9 +214,6 @@ I’m studying artificial intelligence and machine learning in Pune and working 
 <h3><code>shubham@github ~ $ ./snake --eat-commits --dark-mode</code></h3>
 
 <img src="./contrib-snake.svg" width="860" alt="Animated snake crossing my GitHub activity" />
-
-ARTWORK -->
-<!-- END-FIRST-RUN -->
 
 <br>
 <a name="connect"></a>

@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="425" height="125" viewBox="0 0 425 125" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">
+<svg xmlns="http://www.w3.org/2000/svg" width="425" height="165" viewBox="0 0 425 165" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">
 <defs></defs>
-<rect x="0.5" y="0.5" width="424" height="124" rx="10" fill="#0d1117" stroke="#30363d"/>
+<rect x="0.5" y="0.5" width="424" height="164" rx="10" fill="#0d1117" stroke="#30363d"/>
 <path d="M0.5 32 V10.5 a10 10 0 0 1 10 -10 H414.5 a10 10 0 0 1 10 10 V32 Z" fill="#161b22"/>
 <line x1="0.5" y1="32" x2="424.5" y2="32" stroke="#30363d"/>
 <circle cx="18" cy="16" r="5.5" fill="#ff5f56"/><circle cx="36" cy="16" r="5.5" fill="#ffbd2e"/><circle cx="54" cy="16" r="5.5" fill="#27c93f"/>
-<text x="212.5" y="20.5" fill="#8b949e" font-size="12" text-anchor="middle">streak.sh</text>
-<text x="212.5" y="70" fill="#58d5e8" font-size="14" text-anchor="middle">Active days and contribution streaks</text><text x="212.5" y="98" fill="#8b949e" font-size="11" text-anchor="middle">Waiting for the first GitHub Actions run</text>
+<text x="212.5" y="20.5" fill="#8b949e" font-size="12" text-anchor="middle">Last 12 months</text>
+<text x="72" y="99" fill="#58d5e8" font-size="27" text-anchor="middle">163</text><text x="72" y="127" fill="#c9d1d9" font-size="12" text-anchor="middle">Active days</text><text x="212" y="99" fill="#ffa657" font-size="27" text-anchor="middle">1</text><text x="212" y="127" fill="#c9d1d9" font-size="12" text-anchor="middle">Streak (days)</text><text x="352" y="99" fill="#bc8cff" font-size="27" text-anchor="middle">36</text><text x="352" y="127" fill="#c9d1d9" font-size="12" text-anchor="middle">Best (days)</text>
 </svg>
