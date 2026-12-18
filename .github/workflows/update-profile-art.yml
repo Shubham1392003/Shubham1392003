@@ -1,0 +1,41 @@
+name: Update profile art
+on:
+  schedule:
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main, master]
+    paths-ignore: ['*.svg', 'data/**']
+permissions:
+  contents: write
+concurrency:
+  group: profile-art
+  cancel-in-progress: true
+
+jobs:
+  render:
+    if: github.repository == 'Shubham1392003/Shubham1392003'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Read GitHub activity
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/fetch_github.py
+      - name: Rebuild and verify artwork
+        run: |
+          python scripts/render_all.py
+          python scripts/check.py
+      - name: Commit changed artwork
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- README.md '*.svg'
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh profile art [skip ci]"
+            git push
+          fi

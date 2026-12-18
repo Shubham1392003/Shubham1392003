@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="125" viewBox="0 0 460 125" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">
+<defs></defs>
+<rect x="0.5" y="0.5" width="459" height="124" rx="10" fill="#0d1117" stroke="#30363d"/>
+<path d="M0.5 32 V10.5 a10 10 0 0 1 10 -10 H449.5 a10 10 0 0 1 10 10 V32 Z" fill="#161b22"/>
+<line x1="0.5" y1="32" x2="459.5" y2="32" stroke="#30363d"/>
+<circle cx="18" cy="16" r="5.5" fill="#ff5f56"/><circle cx="36" cy="16" r="5.5" fill="#ffbd2e"/><circle cx="54" cy="16" r="5.5" fill="#27c93f"/>
+<text x="230.0" y="20.5" fill="#8b949e" font-size="12" text-anchor="middle">languages.sh</text>
+<text x="230.0" y="70" fill="#58d5e8" font-size="14" text-anchor="middle">Languages in public repositories</text><text x="230.0" y="98" fill="#8b949e" font-size="11" text-anchor="middle">Waiting for the first GitHub Actions run</text>
+</svg>
