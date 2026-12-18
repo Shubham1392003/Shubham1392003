@@ -224,6 +224,6 @@ I’m studying artificial intelligence and machine learning in Pune and working 
 <p><a href="https://linkedin.com/in/shubham-kendre-23b605285"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a> &nbsp; <a href="https://sk-coral.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-623EA7?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfolio" /></a> &nbsp; <a href="https://github.com/Shubham1392003"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a> &nbsp; <a href="https://leetcode.com/u/Shubham_Kendre_2003/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&amp;logo=leetcode&amp;logoColor=black" alt="LeetCode" /></a></p>
 
 <br>
-<sub>Built with <a href="./scripts">Python</a> · Updated daily by GitHub Actions · Profile design adapted from <a href="https://github.com/Harshal844600/Harshal844600">Harshal Vidhate</a></sub>
+<sub>Built with <a href="./scripts">Python</a> · Updated daily by GitHub Actions </sub>
 
 </div>
