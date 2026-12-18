@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 320">
+  <rect width="500" height="320" fill="#0d1117"/>
+  <ellipse id="orbit" cx="250" cy="160" rx="200" ry="90" fill="none" stroke="#30363d" stroke-dasharray="3 6"/>
+  <circle cx="250" cy="160" r="42" fill="#3FB950" fill-opacity="0.12"/>
+  <text x="250" y="166" text-anchor="middle" fill="#3FB950" font-family="monospace" font-size="16" font-weight="bold">SHUBHAM</text>
+  <g font-family="monospace" font-size="13" font-weight="bold" text-anchor="middle">
+    <text fill="#61DAFB">React<animateMotion dur="16s" begin="-0s" repeatCount="indefinite"><mpath href="#orbit"/></animateMotion></text>
+    <text fill="#3FB950">Python<animateMotion dur="16s" begin="-2.7s" repeatCount="indefinite"><mpath href="#orbit"/></animateMotion></text>
+    <text fill="#E4405F">Node.js<animateMotion dur="16s" begin="-5.3s" repeatCount="indefinite"><mpath href="#orbit"/></animateMotion></text>
+    <text fill="#FF6F00">TensorFlow<animateMotion dur="16s" begin="-8s" repeatCount="indefinite"><mpath href="#orbit"/></animateMotion></text>
+    <text fill="#47A248">MongoDB<animateMotion dur="16s" begin="-10.7s" repeatCount="indefinite"><mpath href="#orbit"/></animateMotion></text>
+    <text fill="#2496ED">Docker<animateMotion dur="16s" begin="-13.3s" repeatCount="indefinite"><mpath href="#orbit"/></animateMotion></text>
+  </g>
+</svg>
